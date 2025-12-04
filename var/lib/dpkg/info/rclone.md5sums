@@ -1,0 +1,10 @@
+6af2b1d27581a862d068653eb5a5f75b  usr/bin/rclone
+af04df0fb3cb04fabbf379a804139953  usr/share/bash-completion/completions/rclone
+551e2ff107f6767548495d9dba1940fe  usr/share/doc-base/rclone.rclone
+d829cb4786bb4b80272f5ff4d9234aa9  usr/share/doc/rclone/MANUAL.html
+5e70d1091a6bfefc05e84ae19b57bd7a  usr/share/doc/rclone/MANUAL.md.gz
+266269616ebaf0daec13ab48eb131295  usr/share/doc/rclone/changelog.Debian.gz
+aaf4e26210d83513242ca75fd906a688  usr/share/doc/rclone/copyright
+4b99d5f05fe2a8347a1e3eddbae1e350  usr/share/doc/rclone/logo_on_light__horizontal_color.svg
+c4016298adb0daf5bb786c2739fa0c1c  usr/share/lintian/overrides/rclone
+fe3a9e99184e8df9287ad7ba3016ad78  usr/share/man/man1/rclone.1.gz
